@@ -6,7 +6,7 @@
 
 ## About the project
 
-This repository contains the source code of my personal portfolio website, [dante2109.github.io](https://dante2109.github.io). It presents my work as a full-stack software engineer: the production platforms I built at Ipsator Analytics (HeliYatra, eCatering, Lakshadweep Tourism and Karnataka Tourism), my skills, my professional journey and ways to get in touch.
+This repository contains the source code of my personal portfolio website, [dante2109.github.io](https://dante2109.github.io). It presents my work as a full stack software engineer: the production platforms I built at Ipsator Analytics (HeliYatra, eCatering, Lakshadweep Tourism and Karnataka Tourism), my skills, my professional journey and ways to get in touch.
 
 The goal was a fast, visually polished single-page site with smooth motion, a 3D animated background and a dark/light theme, exported as static files and hosted for free on GitHub Pages.
 

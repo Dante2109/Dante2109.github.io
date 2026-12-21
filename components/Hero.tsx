@@ -29,7 +29,7 @@ export default function Hero() {
               style={{ y: y1 }}
               className="text-[13vw] sm:text-[11vw] md:text-[9vw] lg:text-[7.5rem] font-black leading-[0.85] md:leading-[0.8] tracking-[-0.07em] -ml-[0.03em] md:-ml-[0.05em]"
             >
-              FULL-STACK<br />
+              FULL STACK<br />
               SOFTWARE<br />
               ENGINEER
             </motion.h1>
@@ -41,7 +41,7 @@ export default function Hero() {
             transition={{ duration: 1, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="mt-10 text-xl md:text-2xl text-brand-muted font-light max-w-xl"
           >
-            Hey, I&apos;m a full-stack software engineer.
+            Hey, I&apos;m a full stack software engineer.
           </motion.p>
 
           <motion.div

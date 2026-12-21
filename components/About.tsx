@@ -20,7 +20,7 @@ export default function About() {
           <div className="md:col-span-8 p-8 md:p-12 space-y-16">
             <div className="space-y-8 max-w-3xl">
               <p className="text-xl md:text-4xl font-light leading-tight tracking-tight text-brand-accent/90">
-                A Full-stack Software Engineer based in <span className="text-brand-accent font-medium italic underline decoration-brand-accent/30">New Delhi</span>, specializing in high-performance web systems and AI Agentic architectures.
+                A Full Stack Software Engineer based in <span className="text-brand-accent font-medium italic underline decoration-brand-accent/30">New Delhi</span>, specializing in high-performance web systems and AI Agentic architectures.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 pt-4 md:pt-8">
                 <div className="space-y-4">

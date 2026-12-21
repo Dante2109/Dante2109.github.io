@@ -53,7 +53,7 @@ export default function Navbar({ toggleTheme, theme }: { toggleTheme: () => void
               AV<span className="text-brand-muted"> / 27</span>
             </a>
             <span className="text-[11px] font-medium tracking-[0.2em] uppercase hidden lg:block text-brand-muted">
-              Full-stack Software Engineer &bull; available for hire
+              Full Stack Software Engineer &bull; available for hire
             </span>
           </div>
 
