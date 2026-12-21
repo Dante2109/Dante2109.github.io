@@ -3,6 +3,16 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Menu, Sun, Moon, X } from "lucide-react";
+import ResumeLink, { RESUME_HREF } from "./ResumeLink";
+
+const navItems = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
+  { label: "Resume", href: RESUME_HREF, resume: true },
+];
 
 export default function Navbar({ toggleTheme, theme }: { toggleTheme: () => void; theme: "dark" | "light" }) {
   const [time, setTime] = useState(new Date());
@@ -29,36 +39,43 @@ export default function Navbar({ toggleTheme, theme }: { toggleTheme: () => void
   //   return `${hours}:${minutes}`;
   // };
 
-  const navItems = ["Projects", "Skills", "About", "Contact"];
-
   return (
     <>
       <motion.header
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-        className="fixed top-0 left-0 w-full z-100 bg-brand-bg/80 backdrop-blur-md transition-colors duration-300"
+        className="sticky top-0 left-0 w-full z-100 bg-brand-bg/80 backdrop-blur-md transition-colors duration-300"
       >
         <div className="container-grid h-20 md:h-24 flex items-center justify-between border-b border-brand-line px-6 md:px-12">
           <div className="flex items-center gap-10">
-            <div className="font-black text-xl tracking-tighter">
+            <a href="#home" className="font-black text-xl tracking-tighter">
               AV<span className="text-brand-muted"> / 27</span>
-            </div>
+            </a>
             <span className="text-[11px] font-medium tracking-[0.2em] uppercase hidden lg:block text-brand-muted">
-              Frontend Developer &bull; available for hire
+              Full-stack Software Engineer &bull; available for hire
             </span>
           </div>
 
-          <nav className="hidden md:flex items-center gap-10">
-            {navItems.map((item) => (
-              <a
-                key={item}
-                href={`#${item.toLowerCase()}`}
-                className="text-[11px] font-semibold tracking-[0.2em] uppercase text-brand-muted hover:text-brand-accent transition-colors"
-              >
-                {item}
-              </a>
-            ))}
+          <nav className="hidden md:flex items-center gap-6 lg:gap-8">
+            {navItems.map((item) =>
+              item.resume ? (
+                <ResumeLink
+                  key={item.label}
+                  className="text-[11px] font-semibold tracking-[0.2em] uppercase text-brand-muted hover:text-brand-accent transition-colors"
+                >
+                  {item.label}
+                </ResumeLink>
+              ) : (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  className="text-[11px] font-semibold tracking-[0.2em] uppercase text-brand-muted hover:text-brand-accent transition-colors"
+                >
+                  {item.label}
+                </a>
+              )
+            )}
           </nav>
 
           <div className="flex items-center gap-4 md:gap-6">
@@ -105,19 +122,35 @@ export default function Navbar({ toggleTheme, theme }: { toggleTheme: () => void
             </div>
 
             <nav className="flex flex-col gap-8">
-              {navItems.map((item, i) => (
-                <motion.a
-                  initial={{ opacity: 0, x: 20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: i * 0.1 }}
-                  key={item}
-                  href={`#${item.toLowerCase()}`}
-                  onClick={() => setIsOpen(false)}
-                  className="text-5xl font-black tracking-tighter hover:text-brand-muted transition-colors"
-                >
-                  {item}
-                </motion.a>
-              ))}
+              {navItems.map((item, i) =>
+                item.resume ? (
+                  <motion.div
+                    key={item.label}
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: i * 0.1 }}
+                  >
+                    <ResumeLink
+                      onClick={() => setIsOpen(false)}
+                      className="text-5xl font-black tracking-tighter hover:text-brand-muted transition-colors"
+                    >
+                      {item.label}
+                    </ResumeLink>
+                  </motion.div>
+                ) : (
+                  <motion.a
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: i * 0.1 }}
+                    key={item.label}
+                    href={item.href}
+                    onClick={() => setIsOpen(false)}
+                    className="text-5xl font-black tracking-tighter hover:text-brand-muted transition-colors"
+                  >
+                    {item.label}
+                  </motion.a>
+                )
+              )}
             </nav>
 
             <div className="mt-auto border-t border-brand-line pt-8">

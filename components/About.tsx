@@ -20,13 +20,13 @@ export default function About() {
           <div className="md:col-span-8 p-8 md:p-12 space-y-16">
             <div className="space-y-8 max-w-3xl">
               <p className="text-xl md:text-4xl font-light leading-tight tracking-tight text-brand-accent/90">
-                A Frontend Engineer based in <span className="text-brand-accent font-medium italic underline decoration-brand-accent/30">New Delhi</span>, specializing in high-performance web systems and AI Agentic architectures.
+                A Full-stack Software Engineer based in <span className="text-brand-accent font-medium italic underline decoration-brand-accent/30">New Delhi</span>, specializing in high-performance web systems and AI Agentic architectures.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 pt-4 md:pt-8">
                 <div className="space-y-4">
                   <span className="text-[11px] font-bold tracking-widest uppercase text-brand-muted">/ Professional Journey</span>
                   <p className="text-base text-brand-muted leading-relaxed font-medium">
-                    With over 2.5 years of experience in the industry, I've transitioned from a dedicated trainee at Masai to a core engineer at Ipsator Analytics. My work revolves around performance, scalability, and creating seamless user experiences for millions.
+                    With 3+ years of experience in the industry, I've transitioned from a dedicated trainee at Masai to a core engineer at Ipsator Analytics. My work revolves around performance, scalability, and creating seamless user experiences for millions.
                   </p>
                 </div>
                 <div className="space-y-4">
@@ -41,7 +41,7 @@ export default function About() {
             {/* Quick Stats / Highlights */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 border-t border-brand-line pt-12">
               {[
-                { label: "Experience", value: "2.5+ YRS" },
+                { label: "Experience", value: "3+ YRS" },
                 { label: "Traffic Handled", value: "1CR+" },
                 { label: "Projects", value: "15+" },
                 { label: "Coffee/Day", value: "∞" },
