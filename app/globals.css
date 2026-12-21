@@ -28,7 +28,7 @@
 
   body {
     @apply bg-brand-bg text-brand-accent font-sans antialiased selection:bg-brand-accent selection:text-brand-bg transition-colors duration-300;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   h1,

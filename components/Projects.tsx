@@ -10,24 +10,28 @@ const PROJECTS = [
     title: "HeliYatra",
     tags: ["Next.js", "Scaling", "1Cr+ Users"],
     image: "https://neon.ipsator.com/c/image/upload/q_90,h_512,w_512,c_fill/v1680515909/heliyatra/images/heli-v1.webp",
+    liveUrl: "https://www.heliyatra.irctc.co.in/",
   },
   {
     id: "02",
     title: "eCatering Admin",
     tags: ["Migration", "Angular to Next.js", "Performance"],
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000",
+    liveUrl: "https://www.ecatering.irctc.co.in/admin",
   },
   {
     id: "03",
     title: "Lakshadweep Tourism",
     tags: ["Seat Mapping", "OTP Auth", "React"],
     image: "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&q=80&w=1000",
+    liveUrl: "https://lakshadweep.irctc.co.in/",
   },
   {
     id: "04",
     title: "Karnataka Tourism",
     tags: ["GraphQL", "WordPress", "Data Integration"],
     image: "https://plus.unsplash.com/premium_photo-1697730504977-26847b1f1f91?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    liveUrl: "https://karnatakatourism.org/en/",
   },
 ];
 
@@ -73,20 +77,27 @@ function ProjectCard({ project, index }: { project: typeof PROJECTS[0], index: n
       transition={{ duration: 0.8, delay: index * 0.1 }}
       className="space-y-10"
     >
-      <div className="relative aspect-[16/10] overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
-        <motion.img
-          whileHover={{ scale: 1.05 }}
-          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          src={project.image}
-          alt={project.title}
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute top-8 left-8">
-          <span className="text-[11px] font-bold px-3 py-1 bg-brand-accent text-brand-bg rounded-sm uppercase tracking-widest">
-            {project.id}
-          </span>
+      <a
+        href={project.liveUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block"
+      >
+        <div className="relative aspect-[16/10] overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
+          <motion.img
+            whileHover={{ scale: 1.05 }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            src={project.image}
+            alt={project.title}
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute top-8 left-8">
+            <span className="text-[11px] font-bold px-3 py-1 bg-brand-accent text-brand-bg rounded-sm uppercase tracking-widest">
+              {project.id}
+            </span>
+          </div>
         </div>
-      </div>
+      </a>
 
       <div className="flex flex-col md:flex-row md:items-end justify-between">
         <div className="mb-6 md:mb-0">
@@ -99,9 +110,15 @@ function ProjectCard({ project, index }: { project: typeof PROJECTS[0], index: n
             ))}
           </div>
         </div>
-        <div className="w-14 h-14 md:w-16 md:h-16 border border-brand-line rounded-full flex items-center justify-center group-hover:bg-brand-accent group-hover:text-brand-bg transition-all self-end md:self-auto">
+        <a
+          href={project.liveUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Open live site for ${project.title}`}
+          className="w-14 h-14 md:w-16 md:h-16 border border-brand-line rounded-full flex items-center justify-center group-hover:bg-brand-accent group-hover:text-brand-bg transition-all self-end md:self-auto"
+        >
           <ArrowUpRight size={24} />
-        </div>
+        </a>
       </div>
     </motion.div>
   );

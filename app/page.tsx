@@ -58,36 +58,49 @@ export default function Home() {
         <main className="relative z-10">
           <Hero />
           <About />
-          <Projects />
-          <GithubActivity theme={theme} />
-          <Contact />
 
           {/* Bento Grid Section for Skills/Info */}
           <section id="skills" className="py-0 border-t border-brand-line">
             <div className="container-grid">
               <div className="grid grid-cols-1 md:grid-cols-12 border-b border-brand-line">
-                <div className="md:col-span-8 p-8 md:p-12 md:border-r border-brand-line space-y-12">
-                  <h2 className="text-[12vw] md:text-8xl font-black tracking-[-0.07em] uppercase leading-tight">STRENGTHS</h2>
+                <div className="md:col-span-6 p-8 md:p-12 md:border-r border-brand-line space-y-12">
+                  <h2 className="text-[12vw] md:text-8xl font-black tracking-[-0.07em] uppercase leading-tight">SKILLS</h2>
                   <p className="text-xl md:text-2xl text-brand-muted leading-relaxed max-w-2xl font-light">
                     Proven track record at Ipsator Analytics, orchestrating migrations to Next.js 14 and managing platforms reaching over 1 Crore users. I specialize in performance tuning and accessible, modern frontend architecture.
                   </p>
                 </div>
-                <div className="md:col-span-4 p-8 md:p-12 flex flex-col justify-between">
-                  <span className="text-[11px] font-semibold tracking-widest text-brand-muted uppercase italic">/ Core Skills</span>
+                <div className="md:col-span-3 p-8 md:p-12 md:border-r border-brand-line flex flex-col justify-between">
+                  <span className="text-[11px] font-semibold tracking-widest text-brand-muted uppercase italic">/ Technical Skills</span>
                   <ul className="space-y-4 text-sm font-bold uppercase tracking-wider mt-12">
                     <li>&rarr; React / Next.js / TypeScript</li>
-                    <li>&rarr; Antigravity Agent Framework</li>
-                    <li>&rarr; TanStack Query / GraphQL</li>
+                    <li>&rarr; JavaScript / HTML & CSS</li>
                     <li>&rarr; Node.js / MongoDB / Express</li>
+                    <li>&rarr; TanStack Query / GraphQL</li>
+                    <li>&rarr; Vue.js</li>
+                    <li>&rarr; Antigravity Agent Framework</li>
                     <li>&rarr; Performance Optimization</li>
                     <li>&rarr; System Architecture</li>
                     {/* <li>&rarr; Gemini AI / LLM Integration</li> */}
                     {/* <li>&rarr; Three.js / Framer Motion</li> */}
                   </ul>
                 </div>
+                <div className="md:col-span-3 p-8 md:p-12 flex flex-col justify-between">
+                  <span className="text-[11px] font-semibold tracking-widest text-brand-muted uppercase italic">/ Soft Skills</span>
+                  <ul className="space-y-4 text-sm font-bold uppercase tracking-wider mt-12">
+                    <li>&rarr; Collaboration</li>
+                    <li>&rarr; Communication</li>
+                    <li>&rarr; Ownership</li>
+                    <li>&rarr; Problem Solving</li>
+                    <li>&rarr; Adaptability</li>
+                  </ul>
+                </div>
               </div>
             </div>
           </section>
+
+          <Projects />
+          <GithubActivity theme={theme} />
+          <Contact />
 
           <footer className="py-0">
             <div className="container-grid">
